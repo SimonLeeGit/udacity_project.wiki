@@ -11,7 +11,7 @@
 * Nanodegree Career Services
 
 
-## 2. Model Evaluation and Validation
+## 2. Model Evaluation and Validation （机器学习基础）
 
 * Training and Testing Models （训练与测试模型）
 
@@ -28,7 +28,7 @@
 * [Project] 预测波士顿房价
 
 
-## 3. Supervised Learning
+## 3. Supervised Learning （监督学习）
 
 * Linear Regression （线性回归）
 
@@ -47,7 +47,7 @@
 * [Project] 监督学习实战项目
 
 
-## 4. Unsupervised Learning
+## 4. Unsupervised Learning （非监督学习）
 
 * Clustering （聚类）
 
@@ -70,7 +70,7 @@
 * [Project] 创建客户细分
 
 
-## 5. Deep Learning
+## 5. Deep Learning （深度学习）
 
 * Neural Networks （神经网络）
 
@@ -85,7 +85,7 @@
 * [Project] Deep Learning Project （狗狗品种分类）
 
 
-## 6. Reinforcement Learning
+## 6. Reinforcement Learning （强化学习）
 
 * Introduction to RL
 
