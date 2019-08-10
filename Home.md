@@ -13,7 +13,7 @@
 
 ## 2. Model Evaluation and Validation （机器学习基础）
 
-* [Training and Testing Models （训练与测试模型）](https://github.com/SimonLeeGit/udacity_project/wiki/Model-Evaluation-and-Validation)
+* [Training and Testing Models （训练与测试模型）](https://github.com/SimonLeeGit/udacity_project/wiki/Training-and-Testing-Models)
 
 * Evaluation Metrics （评估指标）
 
